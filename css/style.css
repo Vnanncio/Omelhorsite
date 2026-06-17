@@ -274,6 +274,34 @@ footer {
 .copyright { font-size: 0.8em; opacity: 0.7; }
 
 /* =========================================
+   Animações CSS3
+   ========================================= */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animado {
+    animation: fadeInUp 0.7s ease-out both;
+}
+
+.card-animado {
+    animation: fadeInUp 0.6s ease-out both;
+}
+
+/* Escalona a entrada de cada card de serviço */
+.card-animado:nth-child(1) { animation-delay: 0.1s; }
+.card-animado:nth-child(2) { animation-delay: 0.25s; }
+.card-animado:nth-child(3) { animation-delay: 0.4s; }
+.card-animado:nth-child(4) { animation-delay: 0.55s; }
+
+/* =========================================
    Responsividade (Mobile)
    ========================================= */
 @media (max-width: 768px) {

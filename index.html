@@ -7,6 +7,16 @@
     <meta name="description" content="S&E Segurança Eletrônica - Proteção para sua família e empresa em Igarapava.">
     <title>Início | S&E Segurança Eletrônica</title>
     <link rel="stylesheet" href="css/style.css">
+
+    <!-- Google Analytics (GA4) -->
+    <!-- IMPORTANTE: troque G-XXXXXXXXXX pelo seu ID de medição real assim que criar a propriedade -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-RC0DXLQ4KW"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-RC0DXLQ4KW');
+    </script>
 </head>
 
 <body>
@@ -19,47 +29,48 @@
         </h1>
     </header>
 
-<nav>
-    <div class="menu-mobile" id="btn-menu" style="display: none; cursor: pointer; color: white; padding: 10px 20px; font-size: 24px;">
-        &#9776; Menu
-    </div>
-    <ul id="nav-lista"]>
-        <li><a href="index.html">Página Inicial</a></li>
-        <li><a href="quemsomos.html">Quem Somos</a></li>
-        <li><a href="regiaoatuacao.html">Região de atuação</a></li>
-        <li><a href="contato.html">Contato</a></li>
-    </ul>
-</nav>
+    <nav>
+        <div class="menu-mobile" id="btn-menu"
+            style="display: none; cursor: pointer; color: white; padding: 10px 20px; font-size: 24px;">
+            &#9776; Menu
+        </div>
+        <ul id="nav-lista">
+            <li><a href="index.html">Página Inicial</a></li>
+            <li><a href="quemsomos.html">Quem Somos</a></li>
+            <li><a href="regiaoatuacao.html">Região de atuação</a></li>
+            <li><a href="contato.html">Contato</a></li>
+        </ul>
+    </nav>
 
     <main>
-        <section>
+        <section class="animado">
             <h2>Proteção Completa para o seu Patrimônio</h2>
             <p>Especialistas em CFTV, alarmes e controle de acesso. Garantimos a segurança da sua residência ou empresa
                 com tecnologia de ponta e suporte técnico rápido em Igarapava e região.</p>
             <img src="imagens/fachadaloja.png" alt="fachadaloja" class="main-image">
         </section>
 
-        <section>
+        <section class="animado">
             <h3>Nossos Principais Serviços</h3>
 
             <div class="servicos-grid">
 
-                <a href="cameras.html" class="servico-card">
+                <a href="cameras.html" class="servico-card card-animado">
                     <h4>Câmeras (CFTV)</h4>
                     <img src="imagens/cameras.png" alt="Instalação de Câmeras">
                 </a>
 
-                <a href="alarmes.html" class="servico-card">
+                <a href="alarmes.html" class="servico-card card-animado">
                     <h4>Sistemas de Alarme</h4>
                     <img src="imagens/alarmes.png" alt="Painel de Alarme">
                 </a>
 
-                <a href="cercas.html" class="servico-card">
+                <a href="cercas.html" class="servico-card card-animado">
                     <h4>Cercas Elétricas</h4>
                     <img src="imagens/cerca.png" alt="Cerca Elétrica">
                 </a>
 
-                <a href="interfonia.html" class="servico-card">
+                <a href="interfonia.html" class="servico-card card-animado">
                     <h4>Interfonia</h4>
                     <img src="imagens/interfonia.png" alt="Interfone">
                 </a>
@@ -77,6 +88,8 @@
             <p class="copyright">&copy; 2026 S&E Segurança Eletrônica - Igarapava/SP</p>
         </div>
     </footer>
+
+    <script src="js/script.js"></script>
 
 </body>
 
