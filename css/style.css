@@ -272,3 +272,43 @@ footer {
 
 .footer-text p { margin-bottom: 5px; }
 .copyright { font-size: 0.8em; opacity: 0.7; }
+
+/* =========================================
+   Responsividade (Mobile)
+   ========================================= */
+@media (max-width: 768px) {
+    /* Faz as colunas empilharem no celular */
+    .servicos-grid, 
+    .camera-panel, 
+    .lista-regiao {
+        grid-template-columns: 1fr;
+    }
+
+    /* Ajusta imagens muito largas */
+    .main-image {
+        width: 100%;
+        height: auto;
+    }
+
+    /* Ajustes da tabela para não quebrar a tela */
+    .tabela-especificacoes {
+        display: block;
+        overflow-x: auto;
+    }
+
+    /* Oculta o menu padrão para usar o Hamburger (Critério 06) */
+    nav ul {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background-color: var(--azul-marinho);
+    }
+
+    /* Classe ativada pelo JavaScript para mostrar o menu */
+    nav ul.ativo {
+        display: flex;
+    }
+    .menu-mobile {
+        display: block !important; 
+    }
+}
